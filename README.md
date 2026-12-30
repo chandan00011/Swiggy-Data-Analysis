@@ -1,12 +1,3 @@
-
-Swiggy-Data-Analysis
-
-Preview
-
-Code
-
-Blame
-95 lines (65 loc) · 2.19 KB
 📊 Swiggy Sales Analysis Dashboard
 📌 Project Overview
 This project is an interactive Swiggy Sales Analysis Dashboard created using Microsoft Excel.
